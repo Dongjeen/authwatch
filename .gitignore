@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+# Real logs contain IP addresses and usernames: never commit them
+*.log
+data/
+!examples/*.log
